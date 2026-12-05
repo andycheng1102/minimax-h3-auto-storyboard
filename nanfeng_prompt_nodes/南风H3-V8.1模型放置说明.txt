@@ -1,0 +1,162 @@
+南风H3 V8.1 模型放置说明
+==========================
+
+适用目录：你的 ComfyUI 安装目录
+节点：南风H3 V8.1 多参视频生成（6+4同LoRA）
+
+重要说明
+--------
+1. 模型文件放好后，需要重新启动ComfyUI，或者在ComfyUI里刷新模型列表。
+2. 文件名可以不同，但必须在V8.1节点的对应下拉框中选中正确文件。
+3. V8.1的一采和二采共用同一个主模型、LoRA链和注意力链。
+4. “启用LoRA”未勾选时，一采和二采都不使用LoRA；勾选后，一采和二采同时使用相同LoRA及相同强度。
+5. Ref2VA和FL2VA是不同任务模型，必须按生成模式选择，不能混用。
+
+
+一、H3主扩散模型（必需）
+------------------------
+放置目录：
+ComfyUI\models\diffusion_models\H3\
+
+Ref2VA（多参考图/单图参考生成）可使用：
+- minimax_h3_ref2va_int8_convrot.safetensors
+- minimaxH3Ref2vaXUELUO_v10.safetensors
+- 其他兼容的H3 Ref2VA完整模型
+
+首尾帧FL2VA必须使用FL2VA模型，例如：
+- minimax_h3_fl2va_int8_convrot.safetensors
+
+混合模型也可以放在这里，但必须确认它确实支持当前Ref2VA或FL2VA模式。
+
+
+二、H3文本编码器（必需）
+----------------------
+放置目录：
+ComfyUI\models\text_encoders\
+
+推荐/兼容文件示例：
+- qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
+- qwen3vl_32b_minimax_h3_int8_convrot.safetensors
+
+节点中的“文本编码器类型”应选择：
+minimax
+
+注意：文本编码器体积很大。显存较低时可以放在CPU运行，但速度会明显变慢。
+
+
+三、视频VAE（必需）
+-----------------
+放置目录：
+ComfyUI\models\vae\
+
+文件：
+minimax_h3_video_vae_fp16.safetensors
+
+
+四、音频VAE（必需）
+-----------------
+放置目录：
+ComfyUI\models\vae\
+
+文件：
+minimax_h3_audio_vae_fp32.safetensors
+
+
+五、H3 3D潜空间放大模型（启用潜空间放大二采时必需）
+------------------------------------------------
+放置目录：
+ComfyUI\models\latent_upscale_models\
+
+可使用：
+- minimax_h3_latent_upscaler_3d_fp16.safetensors
+- minimax_h3_latent_upscaler_3d_bf16.safetensors
+
+节点里的“H3潜空间精度”要与所选权重和显卡支持情况匹配。
+RTX 50系列可以优先测试bf16；兼容性优先时使用fp16。
+
+
+六、H3 LoRA（可选；Turbo少步生成时通常需要）
+-----------------------------------------
+放置目录：
+ComfyUI\models\loras\H3\
+
+Ref2VA 4步Turbo推荐示例：
+minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors
+
+FL2VA LoRA示例：
+- minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy.safetensors
+- minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors
+
+重要：
+- Ref2V/Ref2VA任务不要使用FL2V/FL2VA专用LoRA。
+- 使用4步Turbo LoRA时，先以LoRA强度1.0作为基线测试。
+- 必须勾选“启用LoRA”，只在下拉框选中文件不会生效。
+- V8.1勾选后，一采和二采自动共用同一组LoRA和相同强度，不需要单独配置二采LoRA。
+
+
+七、推荐的目录结构示例
+--------------------
+ComfyUI\models\
+├─ diffusion_models\
+│  └─ H3\
+│     ├─ minimax_h3_ref2va_int8_convrot.safetensors
+│     └─ minimax_h3_fl2va_int8_convrot.safetensors
+├─ text_encoders\
+│  └─ qwen3vl_32b_minimax_h3_int8_convrot.safetensors
+├─ vae\
+│  ├─ minimax_h3_video_vae_fp16.safetensors
+│  └─ minimax_h3_audio_vae_fp32.safetensors
+├─ latent_upscale_models\
+│  └─ minimax_h3_latent_upscaler_3d_fp16.safetensors
+└─ loras\
+   └─ H3\
+      └─ minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors
+
+
+八、V8.1最低模型组合
+------------------
+不启用潜空间二采、不启用LoRA：
+1. H3 Ref2VA或FL2VA主模型
+2. H3文本编码器
+3. H3视频VAE
+4. H3音频VAE
+
+启用V8.1潜空间放大二采：
+在以上四项基础上增加：
+5. H3 3D潜空间放大模型
+
+使用4步Turbo少步生成：
+再增加：
+6. 与任务模式匹配的H3 Turbo LoRA
+
+
+九、8GB显存提示
+--------------
+8GB显卡不能只靠提高“预留显存”保证运行。建议同时：
+- 开启UniBlockSwap。
+- GPU常驻块数从1开始。
+- 使用INT8主模型。
+- 文本编码器放CPU。
+- 使用较低的一采分辨率和较短时长。
+- 参考图最长边先选择1280。
+- 潜空间二采目标分辨率不要一开始设得过高。
+
+“预留显存”表示减少ComfyUI/AIMDO可使用的GPU预算，不是增加显存；数值越高通常越慢，设置过高还可能导致可用预算不足。
+
+
+十、放置后检查
+------------
+打开V8.1节点，确认以下下拉框能看到文件：
+- 模型
+- 文本编码器
+- 视频VAE
+- 音频VAE
+- H3潜空间放大模型
+- LoRA 1/2/3
+
+如果下拉框看不到：
+1. 检查目录是否正确。
+2. 检查模型是否多套了一层文件夹。
+3. 检查扩展名是否为.safetensors。
+4. 刷新浏览器和模型列表。
+5. 必要时在没有任务运行时重新启动ComfyUI。

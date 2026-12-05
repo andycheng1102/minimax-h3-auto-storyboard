@@ -1,0 +1,20 @@
+{
+  "version": 5,
+  "api_format": "local",
+  "api_url": "",
+  "api_key": "",
+  "model": "Qwen3.5-9B/Qwen3.5-9B-Q8_0.gguf",
+  "available_models": [
+    "Qwen3.5-9B/Qwen3.5-9B-Q8_0.gguf"
+  ],
+  "vision_api_format": "local",
+  "vision_api_url": "",
+  "vision_api_key": "",
+  "vision_model": "Qwen3.5-9B/Qwen3.5-9B-Q8_0.gguf",
+  "vision_available_models": [
+    "Qwen3.5-9B/Qwen3.5-9B-Q8_0.gguf"
+  ],
+  "read_media": true,
+  "optimize_on_run": true,
+  "unload_ollama_after_optimize": true
+}

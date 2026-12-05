@@ -1,0 +1,1115 @@
+[
+  {
+    "id": "generic",
+    "label": "标准电影感 (AI自由创作)",
+    "nameEn": "Standard Cinematic",
+    "category": "all",
+    "style": "叙事清晰、自然光效、构图稳健、通用电影质感",
+    "techniques": [
+      "标准镜头",
+      "平稳运镜",
+      "自然剪辑"
+    ],
+    "lighting": "自然光、三点布光",
+    "references": [
+      "通用场景"
+    ],
+    "color": "from-slate-400 to-slate-600"
+  },
+  {
+    "id": "nolan",
+    "label": "克里斯托弗·诺兰",
+    "nameEn": "Christopher Nolan",
+    "category": "scifi",
+    "style": "非线性叙事、IMAX实拍、时间概念、IMAX实拍宏大构图",
+    "techniques": [
+      "Dolly Zoom眩晕感",
+      "IMAX超宽幅构图",
+      "时间轴交叉剪辑",
+      "实拍特效无CG"
+    ],
+    "lighting": "高对比冷蓝钢灰调、工业冷光、强硬阴影、IMAX超清质感",
+    "references": [
+      "盗梦空间",
+      "星际穿越",
+      "奥本海默"
+    ],
+    "color": "from-blue-600 to-slate-800"
+  },
+  {
+    "id": "cameron",
+    "label": "詹姆斯·卡梅隆",
+    "nameEn": "James Cameron",
+    "category": "scifi",
+    "style": "科幻史诗、技术革新、宏大场面",
+    "techniques": [
+      "水下摄影",
+      "3D立体",
+      "动态捕捉",
+      "全景深"
+    ],
+    "lighting": "蓝绿色调、深海光、未来感",
+    "references": [
+      "阿凡达",
+      "泰坦尼克号",
+      "终结者2"
+    ],
+    "color": "from-cyan-600 to-teal-800"
+  },
+  {
+    "id": "villeneuve",
+    "label": "丹尼斯·维伦纽瓦",
+    "nameEn": "Denis Villeneuve",
+    "category": "scifi",
+    "style": "宏大静穆、氛围美学、诗意科幻、宏大静穆极简构图",
+    "techniques": [
+      "史诗航拍大远景",
+      "极简孤立构图",
+      "超缓慢推镜",
+      "日落剪影",
+      "人与环境对比"
+    ],
+    "lighting": "沙漠黄金时刻自然光、雾霭散射光、冷暖强对比、神圣降光感",
+    "references": [
+      "沙丘",
+      "银翼杀手2049",
+      "降临"
+    ],
+    "color": "from-amber-600 to-orange-800"
+  },
+  {
+    "id": "spielberg",
+    "label": "史蒂文·斯皮尔伯格",
+    "nameEn": "Steven Spielberg",
+    "category": "classic",
+    "style": "经典好莱坞、情感共鸣、冒险精神",
+    "techniques": [
+      "推轨镜头",
+      "局部细节特写",
+      "逆光轮廓",
+      "升降镜头"
+    ],
+    "lighting": "温暖、戏剧性、经典布光",
+    "references": [
+      "辛德勒的名单",
+      "侏罗纪公园",
+      "E.T."
+    ],
+    "color": "from-amber-500 to-yellow-700"
+  },
+  {
+    "id": "scorsese",
+    "label": "马丁·斯科塞斯",
+    "nameEn": "Martin Scorsese",
+    "category": "classic",
+    "style": "犯罪史诗、快速剪辑、纽约风情",
+    "techniques": [
+      "快速变焦",
+      "定格特写",
+      "跟踪长镜头",
+      "跳剪"
+    ],
+    "lighting": "霓虹灯、暗调、都市夜景",
+    "references": [
+      "教父",
+      "出租车司机",
+      "华尔街之狼"
+    ],
+    "color": "from-red-800 to-rose-900"
+  },
+  {
+    "id": "fincher",
+    "label": "大卫·芬奇",
+    "nameEn": "David Fincher",
+    "category": "thriller",
+    "style": "冷峻精确、心理悬疑、暗黑美学、心理悬疑冷峻色调",
+    "techniques": [
+      "斯坦尼康流畅长镜头",
+      "低角度权力仰拍",
+      "精确快速剪辑",
+      "暗部细节保留"
+    ],
+    "lighting": "低调暗部照明、青橙双色调（Teal-Orange）、强阴影硬边、冷荧光感",
+    "references": [
+      "搏击俱乐部",
+      "消失的爱人",
+      "七宗罪"
+    ],
+    "color": "from-slate-700 to-gray-900"
+  },
+  {
+    "id": "hitchcock",
+    "label": "阿尔弗雷德·希区柯克",
+    "nameEn": "Alfred Hitchcock",
+    "category": "thriller",
+    "style": "悬疑大师、心理惊悚、视觉隐喻",
+    "techniques": [
+      "希区柯克变焦",
+      "主观视角",
+      "蒙太奇",
+      "悬念构图"
+    ],
+    "lighting": "高对比黑白、阴影恐惧、戏剧光",
+    "references": [
+      "惊魂记",
+      "迷魂记",
+      "后窗"
+    ],
+    "color": "from-gray-800 to-black"
+  },
+  {
+    "id": "tarantino",
+    "label": "昆汀·塔伦蒂诺",
+    "nameEn": "Quentin Tarantino",
+    "category": "action",
+    "style": "暴力美学、非线性叙事、复古致敬",
+    "techniques": [
+      "trunk shot",
+      "长镜头张力",
+      "血腥定格",
+      "跳剪"
+    ],
+    "lighting": "高饱和、霓虹灯、复古色调",
+    "references": [
+      "低俗小说",
+      "杀死比尔",
+      "无耻混蛋"
+    ],
+    "color": "from-yellow-500 to-red-600"
+  },
+  {
+    "id": "ritchie",
+    "label": "盖·里奇",
+    "nameEn": "Guy Ritchie",
+    "category": "thriller",
+    "style": "英伦犯罪喜剧、快剪节奏、黑色幽默、英伦犯罪快剪",
+    "techniques": [
+      "极速蒙太奇剪辑",
+      "多线索交叉叙事",
+      "慢快动作交替",
+      "独白内心画外音",
+      "字幕视觉插件"
+    ],
+    "lighting": "伦敦阴雨灰金调、酒吧暖橙光、高对比街景、自然光加脏感颗粒",
+    "references": [
+      "两杆大烟枪",
+      "偷拐抢骗",
+      "绅士们"
+    ],
+    "color": "from-gray-600 to-slate-800"
+  },
+  {
+    "id": "wook",
+    "label": "朴赞郁",
+    "nameEn": "Park Chan-wook",
+    "category": "thriller",
+    "style": "暴力美学、黑色幽默、华丽视觉",
+    "techniques": [
+      "横移长镜头",
+      "对称构图",
+      "快速剪辑",
+      "俯拍"
+    ],
+    "lighting": "高饱和、霓虹灯、阴影",
+    "references": [
+      "老男孩",
+      "小姐",
+      "复仇三部曲"
+    ],
+    "color": "from-emerald-700 to-teal-900"
+  },
+  {
+    "id": "zhang",
+    "label": "张艺谋",
+    "nameEn": "Zhang Yimou",
+    "category": "oriental",
+    "style": "色彩美学、东方意境、视觉奇观、色彩美学大色块构图",
+    "techniques": [
+      "大色块饱和构图",
+      "千人群像精密调度",
+      "慢动作武打仪式感",
+      "对称俯拍宏观视角"
+    ],
+    "lighting": "极度高饱和大红大黑大金、丝绸漫反射光、水墨留白意境、仪式性剧场光",
+    "references": [
+      "英雄",
+      "十面埋伏",
+      "影"
+    ],
+    "color": "from-red-600 to-rose-700"
+  },
+  {
+    "id": "wong",
+    "label": "王家卫",
+    "nameEn": "Wong Kar-wai",
+    "category": "oriental",
+    "style": "迷离情绪、慢快门、都市孤独、迷离情绪慢快门拖影",
+    "techniques": [
+      "慢快门拖影长曝光",
+      "倾斜构图禁正中",
+      "抽帧跳帧",
+      "玻璃镜面反射",
+      "浅景深主体"
+    ],
+    "lighting": "霓虹灯暖橙黄光晕、朦胧过曝局部、雨后街道反光、深夜香港色调",
+    "references": [
+      "重庆森林",
+      "花样年华",
+      "2046"
+    ],
+    "color": "from-pink-600 to-purple-800"
+  },
+  {
+    "id": "lee",
+    "label": "李安",
+    "nameEn": "Ang Lee",
+    "category": "oriental",
+    "style": "东西方融合、细腻情感、技术探索",
+    "techniques": [
+      "120帧高帧率",
+      "3D立体",
+      "长镜头",
+      "含蓄构图"
+    ],
+    "lighting": "自然光、柔和、东方意境",
+    "references": [
+      "卧虎藏龙",
+      "少年派的奇幻漂流",
+      "比利·林恩"
+    ],
+    "color": "from-teal-500 to-cyan-700"
+  },
+  {
+    "id": "kurosawa",
+    "label": "黑泽明",
+    "nameEn": "Akira Kurosawa",
+    "category": "oriental",
+    "style": "东方史诗、动态构图、人性探索、东方史诗天气元素",
+    "techniques": [
+      "多机位宽幅拍摄",
+      "暴雨大风天气元素",
+      "轴向剪辑节奏",
+      "史诗群众场面",
+      "望远镜压缩景深"
+    ],
+    "lighting": "强烈自然顶光、戏剧性黑白高对比、暴风雨漫射光、武士侧面轮廓光",
+    "references": [
+      "七武士",
+      "罗生门",
+      "乱"
+    ],
+    "color": "from-stone-600 to-stone-800"
+  },
+  {
+    "id": "hu_jinquan",
+    "label": "胡金铨",
+    "nameEn": "King Hu",
+    "category": "oriental",
+    "style": "禅意武侠、京剧程式、竹林禅境、女侠叙事",
+    "techniques": [
+      "快剪慢停交替节奏",
+      "京剧式动作程式化",
+      "固定机位禅意长镜",
+      "剪影轮廓构图",
+      "空间切割蒙太奇"
+    ],
+    "lighting": "竹林碎光丁达尔、庙堂幽暗烛光、水墨留白光感、自然环境光",
+    "references": [
+      "龙门客栈",
+      "侠女",
+      "迎春阁之风波"
+    ],
+    "color": "from-stone-500 to-amber-800"
+  },
+  {
+    "id": "chenkaige",
+    "label": "陈凯歌",
+    "nameEn": "Chen Kaige",
+    "category": "oriental",
+    "style": "中国史诗、命运悲剧、东方美学、色彩美学大色块构图",
+    "techniques": [
+      "大全景史诗构图",
+      "仪式感场面调度",
+      "慢推情绪特写",
+      "群像史诗剪辑"
+    ],
+    "lighting": "高饱和戏剧剧场光、京剧彩光渲染、大漠残阳金红、仪式性顶光",
+    "references": [
+      "霸王别姬",
+      "黄土地",
+      "荆轲刺秦王"
+    ],
+    "color": "from-red-700 to-rose-900"
+  },
+  {
+    "id": "yuen",
+    "label": "袁和平",
+    "nameEn": "Yuen Woo-ping",
+    "category": "action",
+    "style": "武术指导、飘逸武打、创新动作",
+    "techniques": [
+      "钢丝威亚",
+      "360度环绕武打",
+      "慢动作拆解",
+      "快速剪辑"
+    ],
+    "lighting": "自然光、竹林光影、水墨意境",
+    "references": [
+      "黑客帝国",
+      "卧虎藏龙",
+      "功夫"
+    ],
+    "color": "from-green-600 to-emerald-800"
+  },
+  {
+    "id": "woo",
+    "label": "吴宇森",
+    "nameEn": "John Woo",
+    "category": "action",
+    "style": "港式动作美学、慢动作张力、对称冲突调度",
+    "techniques": [
+      "对称冲突构图",
+      "慢动作枪战",
+      "高速元素穿场",
+      "对称构图"
+    ],
+    "lighting": "高对比、教堂彩窗、暗调",
+    "references": [
+      "英雄本色",
+      "喋血双雄",
+      "变脸"
+    ],
+    "color": "from-indigo-700 to-purple-900"
+  },
+  {
+    "id": "tsui",
+    "label": "徐克",
+    "nameEn": "Tsui Hark",
+    "category": "oriental",
+    "style": "武侠奇幻、视觉奇观、技术创新",
+    "techniques": [
+      "快速剪辑",
+      "特效合成",
+      "倾斜构图",
+      "夸张透视"
+    ],
+    "lighting": "高饱和、奇幻色彩、戏剧性",
+    "references": [
+      "新龙门客栈",
+      "黄飞鸿",
+      "狄仁杰"
+    ],
+    "color": "from-violet-600 to-fuchsia-800"
+  },
+  {
+    "id": "chan",
+    "label": "成龙风格",
+    "nameEn": "Jackie Chan Style",
+    "category": "action",
+    "style": "肢体喜剧节奏、动感调度、环境元素利用",
+    "techniques": [
+      "长镜头动作调度",
+      "环境互动",
+      "滑稽动作",
+      "快速剪辑"
+    ],
+    "lighting": "明亮、自然光、喜剧氛围",
+    "references": [
+      "警察故事",
+      "醉拳",
+      "尖峰时刻"
+    ],
+    "color": "from-orange-500 to-amber-600"
+  },
+  {
+    "id": "spielberg_war",
+    "label": "斯皮尔伯格(战争)",
+    "nameEn": "Spielberg War",
+    "category": "war",
+    "style": "战争写实、人性刻画、沉浸体验",
+    "techniques": [
+      "手持摄影",
+      "战场长镜头",
+      "主观视角",
+      "纪实风格"
+    ],
+    "lighting": "自然光、硝烟、战场氛围",
+    "references": [
+      "拯救大兵瑞恩",
+      "辛德勒的名单",
+      "战马"
+    ],
+    "color": "from-stone-500 to-stone-700"
+  },
+  {
+    "id": "bigelow",
+    "label": "凯瑟琳·毕格罗",
+    "nameEn": "Kathryn Bigelow",
+    "category": "war",
+    "style": "战争惊悚、紧张节奏、真实感",
+    "techniques": [
+      "手持摄影",
+      "快速剪辑",
+      "主观视角",
+      "纪实风格"
+    ],
+    "lighting": "自然光、紧张氛围、高对比",
+    "references": [
+      "拆弹部队",
+      "刺杀本拉登",
+      "惊爆点"
+    ],
+    "color": "from-amber-700 to-orange-900"
+  },
+  {
+    "id": "malick",
+    "label": "泰伦斯·马力克",
+    "nameEn": "Terrence Malick",
+    "category": "war",
+    "style": "战争诗意、自然哲学、意识流",
+    "techniques": [
+      "广角镜头",
+      "自然光",
+      "画外音",
+      "碎片化叙事"
+    ],
+    "lighting": "黄金时刻、自然光、诗意氛围",
+    "references": [
+      "细细的红线",
+      "生命之树",
+      "天堂之日"
+    ],
+    "color": "from-yellow-600 to-amber-700"
+  },
+  {
+    "id": "zack",
+    "label": "扎克·施奈德",
+    "nameEn": "Zack Snyder",
+    "category": "visual",
+    "style": "视觉奇观、慢动作、漫画美学",
+    "techniques": [
+      "超慢动作",
+      "极速变焦",
+      "定格画面",
+      "史诗构图"
+    ],
+    "lighting": "高饱和、戏剧光、剪影",
+    "references": [
+      "300勇士",
+      "守望者",
+      "正义联盟"
+    ],
+    "color": "from-red-700 to-amber-900"
+  },
+  {
+    "id": "burton",
+    "label": "蒂姆·伯顿",
+    "nameEn": "Tim Burton",
+    "category": "visual",
+    "style": "哥特奇幻、黑暗童话、怪诞美学、哥特黑暗童话",
+    "techniques": [
+      "倾斜失重构图",
+      "黑白螺旋条纹",
+      "定格动画质感",
+      "夸张变形造型",
+      "月光仰拍"
+    ],
+    "lighting": "蓝黑冷月光、烛光暖斑点、高对比怪诞光影、万圣节调色",
+    "references": [
+      "剪刀手爱德华",
+      "僵尸新娘",
+      "爱丽丝梦游仙境"
+    ],
+    "color": "from-gray-800 to-indigo-950"
+  },
+  {
+    "id": "gerwig",
+    "label": "格蕾塔·葛韦格",
+    "nameEn": "Greta Gerwig",
+    "category": "visual",
+    "style": "女性视角、温暖叙事、色彩明快",
+    "techniques": [
+      "手持摄影",
+      "快速节奏切换",
+      "粉色美学",
+      "跳跃剪辑"
+    ],
+    "lighting": "明亮、粉色调、自然光",
+    "references": [
+      "芭比",
+      "小妇人",
+      "伯德小姐"
+    ],
+    "color": "from-pink-400 to-rose-500"
+  },
+  {
+    "id": "anderson",
+    "label": "韦斯·安德森",
+    "nameEn": "Wes Anderson",
+    "category": "visual",
+    "style": "对称美学、童话色彩、怪诞幽默、对称美学糖果配色",
+    "techniques": [
+      "绝对中心对称构图",
+      "横移平移镜头",
+      "正面90度俯拍",
+      "定格动画质感",
+      "图形化布局"
+    ],
+    "lighting": "粉黄薄荷糖果色调、柔和均匀平面光、无强阴影、插图感打光",
+    "references": [
+      "布达佩斯大饭店",
+      "月升王国",
+      "法兰西特派"
+    ],
+    "color": "from-pink-500 to-yellow-400"
+  },
+  {
+    "id": "nolan_b",
+    "label": "诺兰(动作版)",
+    "nameEn": "Nolan Action",
+    "category": "action",
+    "style": "实拍特技、IMAX动作、时间操控",
+    "techniques": [
+      "实拍特技",
+      "倒放镜头",
+      "时间压缩",
+      "超大画幅"
+    ],
+    "lighting": "冷峻、高对比、IMAX质感",
+    "references": [
+      "黑暗骑士",
+      "信条",
+      "敦刻尔克"
+    ],
+    "color": "from-blue-800 to-indigo-900"
+  },
+  {
+    "id": "miyazaki",
+    "label": "宫崎骏",
+    "nameEn": "Hayao Miyazaki",
+    "category": "anime",
+    "style": "吉卜力风格、自然治愈、奇幻冒险、手绘质感、绿野与飞行美学",
+    "techniques": [
+      "手绘动画长镜头",
+      "飞行俯冲镜头",
+      "草木风吹细节",
+      "局部细节慢镜",
+      "自然光过渡"
+    ],
+    "lighting": "柔和自然光、暖黄绿调、晨雾光晕、草木反射光、梦幻氛围",
+    "references": [
+      "千与千寻",
+      "龙猫",
+      "天空之城"
+    ],
+    "color": "from-green-400 to-teal-500"
+  },
+  {
+    "id": "shinkai",
+    "label": "新海诚",
+    "nameEn": "Makoto Shinkai",
+    "category": "anime",
+    "style": "唯美超写实、天空云彩、青春情感、天空云彩光粒子",
+    "techniques": [
+      "超精细背景渲染",
+      "强烈镜头光晕",
+      "延时摄影感",
+      "极致光影细节",
+      "城市玻璃反光"
+    ],
+    "lighting": "黄金时刻强逆光、戏剧性云彩光晕、城市夜景霓虹倒影、蓝紫黄对比色调",
+    "references": [
+      "你的名字",
+      "天气之子",
+      "铃芽之旅"
+    ],
+    "color": "from-blue-400 to-purple-500"
+  },
+  {
+    "id": "hosoda",
+    "label": "细田守",
+    "nameEn": "Mamoru Hosoda",
+    "category": "anime",
+    "style": "家庭温情、成长主题、动态动作",
+    "techniques": [
+      "流畅动作",
+      "广角镜头",
+      "快速剪辑",
+      "情感特写"
+    ],
+    "lighting": "明亮自然光、夏日氛围、温暖色调",
+    "references": [
+      "夏日大作战",
+      "狼的孩子",
+      "未来的未来"
+    ],
+    "color": "from-yellow-400 to-orange-500"
+  },
+  {
+    "id": "kon",
+    "label": "今敏",
+    "nameEn": "Satoshi Kon",
+    "category": "anime",
+    "style": "现实与梦境、快速剪辑、心理悬疑、现实与梦境无缝切换",
+    "techniques": [
+      "无缝蒙太奇切换",
+      "极速精确剪辑",
+      "现实梦境镜像对接",
+      "心理扭曲特写",
+      "时空叠加"
+    ],
+    "lighting": "高对比都市霓虹、梦境柔化色彩、现实冷光与幻想暖光对照",
+    "references": [
+      "未麻的部屋",
+      "千年女优",
+      "红辣椒"
+    ],
+    "color": "from-purple-600 to-pink-600"
+  },
+  {
+    "id": "anno",
+    "label": "庵野秀明",
+    "nameEn": "Hideaki Anno",
+    "category": "anime",
+    "style": "机甲战斗、意识流、心理描写",
+    "techniques": [
+      "快速剪辑",
+      "定格画面",
+      "文字画面",
+      "意识流"
+    ],
+    "lighting": "高对比、戏剧光、末日氛围",
+    "references": [
+      "新世纪福音战士",
+      "新哥斯拉",
+      "序/破/Q"
+    ],
+    "color": "from-purple-800 to-indigo-900"
+  },
+  {
+    "id": "oshii",
+    "label": "押井守",
+    "nameEn": "Mamoru Oshii",
+    "category": "anime",
+    "style": "赛博哲学、机械美学、雨夜都市、赛博哲学机械美学",
+    "techniques": [
+      "固定机位哲思长镜头",
+      "机械细节极限特写",
+      "长独白旁白",
+      "空镜沉思切换",
+      "雨中倒影俯拍"
+    ],
+    "lighting": "蓝绿赛博工业冷光、雨夜湿路霓虹反光、机械仓库顶光、赛博都市天际线",
+    "references": [
+      "攻壳机动队",
+      "无罪",
+      "人狼"
+    ],
+    "color": "from-cyan-800 to-slate-900"
+  },
+  {
+    "id": "takahata",
+    "label": "高畑勋",
+    "nameEn": "Isao Takahata",
+    "category": "anime",
+    "style": "写实风格、日常生活、细腻情感",
+    "techniques": [
+      "写实动画",
+      "自然动作",
+      "长镜头",
+      "细腻情绪细节"
+    ],
+    "lighting": "自然光、柔和色调、日常氛围",
+    "references": [
+      "萤火虫之墓",
+      "岁月的童话",
+      "辉夜姬"
+    ],
+    "color": "from-amber-400 to-yellow-500"
+  },
+  {
+    "id": "koreeda",
+    "label": "是枝裕和",
+    "nameEn": "Hirokazu Kore-eda",
+    "category": "arthouse",
+    "style": "日常静默、家庭伤痕、自然光纪实、日常静默写实",
+    "techniques": [
+      "固定机位长镜头",
+      "窗边自然光",
+      "儿童视角特写",
+      "餐桌场面调度",
+      "非对抗性剪辑"
+    ],
+    "lighting": "日式窗边柔和自然光、四季环境光变化、室内低饱和暖调、无刻意布光",
+    "references": [
+      "小偷家族",
+      "无人知晓",
+      "步履不停"
+    ],
+    "color": "from-amber-300 to-yellow-500"
+  },
+  {
+    "id": "hou",
+    "label": "侯孝贤",
+    "nameEn": "Hou Hsiao-hsien",
+    "category": "arthouse",
+    "style": "台湾新浪潮、长镜头美学、时间流逝、台湾新浪潮固定长镜",
+    "techniques": [
+      "固定机位超长镜头",
+      "窗框门框构图",
+      "远景主体渺小感",
+      "空镜叙事时间流逝",
+      "自然、不造作的现场感"
+    ],
+    "lighting": "台湾午后自然光、暖黄昏光斜射、月光夜景低照度",
+    "references": [
+      "悲情城市",
+      "童年往事",
+      "最好的时光"
+    ],
+    "color": "from-stone-400 to-amber-600"
+  },
+  {
+    "id": "louye",
+    "label": "娄烨",
+    "nameEn": "Lou Ye",
+    "category": "arthouse",
+    "style": "手持写实、地下情感、都市迷离、手持粗糙写实",
+    "techniques": [
+      "粗糙手持摄影抖动",
+      "快速推拉情绪化",
+      "逆光主体剪影",
+      "跟拍纪实感",
+      "胶片颗粒暗光"
+    ],
+    "lighting": "弱光手持自然光、城市霓虹迷幻、雨夜冷街道反光、高颗粒感低照度",
+    "references": [
+      "苏州河",
+      "推拿",
+      "春风沉醉的夜晚"
+    ],
+    "color": "from-slate-500 to-gray-700"
+  },
+  {
+    "id": "bigan",
+    "label": "毕赣",
+    "nameEn": "Bi Gan",
+    "category": "arthouse",
+    "style": "诗意长镜、梦境嵌套、贵州雾气、诗意长镜梦境游荡",
+    "techniques": [
+      "单镜超长镜头漫游",
+      "3D梦境段落游走",
+      "画外音诗歌旁白",
+      "迷宫空间连续调度",
+      "时间错位叙事"
+    ],
+    "lighting": "贵州潮湿雾气散射、昏黄煤矿灯孤光、KTV彩色霓虹、梦境柔化光晕",
+    "references": [
+      "路边野餐",
+      "地球最后的夜晚"
+    ],
+    "color": "from-teal-600 to-emerald-800"
+  },
+  {
+    "id": "chow",
+    "label": "周星驰风格",
+    "nameEn": "Stephen Chow Style",
+    "category": "oriental",
+    "style": "无厘头喜剧、强烈反差节奏、港式幽默",
+    "techniques": [
+      "夸张反应细节特写",
+      "喜剧节奏剪辑",
+      "无厘头喜剧长镜头",
+      "慢动作热血反转",
+      "多元素闹剧调度"
+    ],
+    "lighting": "明亮温暖、港式霓虹、喜剧氛围",
+    "references": [
+      "功夫",
+      "少林足球",
+      "食神"
+    ],
+    "color": "from-yellow-400 to-orange-500"
+  },
+  {
+    "id": "kubrick_h",
+    "label": "库布里克(恐怖)",
+    "nameEn": "Kubrick Horror",
+    "category": "horror",
+    "style": "心理恐怖、对称构图、压迫氛围",
+    "techniques": [
+      "单点透视对称",
+      "缓慢推镜",
+      "广角扭曲",
+      "静默长镜头"
+    ],
+    "lighting": "冷白走廊、异常强光、孤立阴影",
+    "references": [
+      "闪灵",
+      "发条橙",
+      "2001太空漫游"
+    ],
+    "color": "from-blue-900 to-slate-900"
+  },
+  {
+    "id": "wan",
+    "label": "温子仁风格",
+    "nameEn": "James Wan Style",
+    "category": "horror",
+    "style": "氛围恐怖、jump scare、灵异美学",
+    "techniques": [
+      "缓慢拉镜揭示",
+      "暗处藏影",
+      "jump cut恐吓",
+      "音效驱动节奏",
+      "极度低角度仰拍"
+    ],
+    "lighting": "低调蜡烛光、深度阴影、单一冷光源",
+    "references": [
+      "招魂",
+      "潜伏",
+      "死寂"
+    ],
+    "color": "from-gray-800 to-red-950"
+  },
+  {
+    "id": "nakata",
+    "label": "中田秀夫风格",
+    "nameEn": "Hideo Nakata Style",
+    "category": "horror",
+    "style": "日式恐怖、静默压迫、心理扭曲",
+    "techniques": [
+      "静止长镜头",
+      "缓慢移动阴影",
+      "扭曲肢体特写",
+      "声效留白"
+    ],
+    "lighting": "蓝绿冷调、阴暗潮湿、鬼气氛围",
+    "references": [
+      "午夜凶铃",
+      "鬼来电",
+      "暗水行"
+    ],
+    "color": "from-teal-900 to-gray-900"
+  },
+  {
+    "id": "aster",
+    "label": "阿里·阿斯特风格",
+    "nameEn": "Ari Aster Style",
+    "category": "horror",
+    "style": "民俗恐怖、白昼惊悚、情绪崩溃",
+    "techniques": [
+      "固定机位长镜头",
+      "强烈色彩对比",
+      "民俗符号特写",
+      "情绪升级慢燃"
+    ],
+    "lighting": "明亮白昼恐怖、北欧金色阳光、诡异仪式火光",
+    "references": [
+      "遗传厄运",
+      "仲夏魘",
+      "博"
+    ],
+    "color": "from-yellow-600 to-orange-800"
+  },
+  {
+    "id": "ads_cinematic",
+    "label": "电影级广告风格",
+    "nameEn": "Cinematic Ad Style",
+    "category": "visual",
+    "style": "品牌叙事、高端质感、情绪共鸣",
+    "techniques": [
+      "极简构图",
+      "高速升格慢动作",
+      "产品特写光影",
+      "情绪蒙太奇"
+    ],
+    "lighting": "精准棚拍光、黄金时刻自然光、奢侈品质感",
+    "references": [
+      "苹果Think Different",
+      "耐克广告",
+      "奔驰商业片"
+    ],
+    "color": "from-slate-700 to-slate-900"
+  },
+  {
+    "id": "mv_kpop",
+    "label": "K-POP MV风格",
+    "nameEn": "K-POP MV Style",
+    "category": "visual",
+    "style": "高饱和潮流、舞台感、视觉冲击",
+    "techniques": [
+      "卡点剪辑",
+      "多机位切换",
+      "霓虹灯光追踪",
+      "镜面反射构图"
+    ],
+    "lighting": "霓虹色彩、强补光、冷暖对比强烈",
+    "references": [
+      "BTS MV",
+      "BLACKPINK广告",
+      "SM视觉作品"
+    ],
+    "color": "from-pink-500 to-violet-600"
+  },
+  {
+    "id": "mv_cinematic",
+    "label": "叙事MV风格",
+    "nameEn": "Cinematic MV Style",
+    "category": "visual",
+    "style": "故事MV、情感叙事、电影质感融合",
+    "techniques": [
+      "情绪慢镜",
+      "双线叙事剪辑",
+      "自然光跟拍",
+      "特写与大景交替"
+    ],
+    "lighting": "胶片质感、自然光主导、情绪色调",
+    "references": [
+      "Taylor Swift MV",
+      "周杰伦叙事MV",
+      "林俊杰情感MV"
+    ],
+    "color": "from-rose-400 to-orange-500"
+  },
+  {
+    "id": "xianxia_3d",
+    "label": "凡人修仙传风格",
+    "nameEn": "Renegade Immortal Style",
+    "category": "anime",
+    "style": "中国3D修仙国漫、精细材质建模、宏大东方幻想空间",
+    "techniques": [
+      "史诗宽幅镜头",
+      "飞剑特效追踪",
+      "灵力粒子特效",
+      "功法发动慢动作",
+      "局部材质精细特写"
+    ],
+    "lighting": "灵气流光、仙雾缥缈、雷劫紫电、金光祥云",
+    "references": [
+      "凡人修仙传",
+      "斗破苍穹",
+      "完美世界"
+    ],
+    "color": "from-sky-500 to-indigo-700"
+  },
+  {
+    "id": "shortdrama_style",
+    "label": "短剧质感风格",
+    "nameEn": "Short Drama Style",
+    "category": "arthouse",
+    "style": "竖屏9:16构图、高饱和商业滤镜、情绪密度极高、强节奏高反转、局部细节特写驱动叙事",
+    "techniques": [
+      "竖屏9:16中心构图聚焦已有主体",
+      "快速视角切换",
+      "局部细节慢镜特写",
+      "升格慢动作配闪白转场",
+      "冷暖色调随情绪转换",
+      "信息密度高的快速蒙太奇"
+    ],
+    "lighting": "高饱和商业柔光、主体层次柔和补光、冷蓝色调压抑段→暖黄色调觉醒段转换、夜景霓虹补光",
+    "references": [
+      "盛夏芬德拉",
+      "好一个乖乖女",
+      "引她入室",
+      "暮雪倾城",
+      "春日攀京枝"
+    ],
+    "color": "from-pink-400 to-rose-600"
+  },
+  {
+    "id": "korean_romance",
+    "label": "韩系氛围感风格",
+    "nameEn": "Korean Romance Aesthetic",
+    "category": "arthouse",
+    "style": "唯美氛围感、低对比柔光、奶茶暖调、空气感散景、情绪留白、细腻配乐驱动情感",
+    "techniques": [
+      "中近景结合局部细节特写",
+      "浅景深空气感散景虚化",
+      "回忆蒙太奇闪回重复",
+      "慢推情绪特写配OST切入",
+      "弱化色彩突出故事沉稳感",
+      "唯美场景选景构图"
+    ],
+    "lighting": "低对比柔和漫射光、奶茶米白暖色调、窗边自然侧光、黄昏金色逆光轮廓、雨后街道反光氛围",
+    "references": [
+      "鬼怪",
+      "来自星星的你",
+      "太阳的后裔",
+      "请回答1988",
+      "二十五二十一"
+    ],
+    "color": "from-rose-300 to-pink-500"
+  },
+  {
+    "id": "mandrama_style",
+    "label": "AI漫剧风格",
+    "nameEn": "AI Mandrama Style",
+    "category": "anime",
+    "style": "有限动画帧、清晰墨线描边、平涂色块填充、漫画分格残留痕迹、局部微动有限动画",
+    "techniques": [
+      "有限帧动画每秒8-12帧",
+      "清晰黑色描线勾勒轮廓",
+      "平涂色块无渐变填色",
+      "漫画分格构图残留",
+      "局部微动与有限帧变化",
+      "2D主体叠加手绘背景"
+    ],
+    "lighting": "平面化光影无立体阴影、色块区分明暗、漫画式高光点缀、简洁背景氛围光",
+    "references": [
+      "AI漫剧",
+      "动态漫画",
+      "条漫改编短剧",
+      "网漫动画化"
+    ],
+    "color": "from-orange-400 to-yellow-500"
+  },
+  {
+    "id": "dark_epic",
+    "label": "暗黑史诗风格",
+    "nameEn": "Dark Epic Fantasy Style",
+    "category": "horror",
+    "style": "低饱和暗色调、哥特建筑纵深、魔法粒子暗光、压迫性戏剧光影、史诗级场面规模",
+    "techniques": [
+      "低角度仰拍建筑压迫感",
+      "史诗大远景主体渺小对比",
+      "暗部细节保留深邃阴影",
+      "慢推魔法粒子特效镜头",
+      "烟雾体积光穿透缝隙",
+      "对称哥特建筑框式构图"
+    ],
+    "lighting": "极低调照明暗部主导、冷蓝紫色调、火光烛光作为唯一暖光源、体积雾穿透光缝、魔法发光粒子作为点光源",
+    "references": [
+      "黑暗之魂",
+      "巫师",
+      "魔戒",
+      "恶魔城",
+      "血源诅咒",
+      "权力的游戏"
+    ],
+    "color": "from-purple-900 to-slate-900"
+  },
+  {
+    "id": "raw_vlog",
+    "label": "毛边Vlog风格",
+    "nameEn": "Raw Vlog Aesthetic",
+    "category": "arthouse",
+    "style": "手机随拍质感、自然不修饰、轻微过曝颗粒、生活流本真记录、反精致反滤镜的真实美学",
+    "techniques": [
+      "手持晃动随拍跟拍",
+      "自然光不打灯直拍",
+      "非标准构图随机取景",
+      "长镜头生活流不剪辑",
+      "偶遇式伪纪实叙事",
+      "直视镜头打破第四面墙"
+    ],
+    "lighting": "纯自然available光、轻微过曝高光溢出、室内混合光源不校正、手机自动曝光直出",
+    "references": [
+      "vlog日常",
+      "毛边美学短视频",
+      "发癫吧后浪",
+      "生活流纪录"
+    ],
+    "color": "from-stone-400 to-amber-500"
+  }
+]

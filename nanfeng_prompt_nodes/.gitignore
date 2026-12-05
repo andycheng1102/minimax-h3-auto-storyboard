@@ -1,0 +1,5 @@
+.env
+.vision-analysis-cache.json
+__pycache__/
+*.py[cod]
+.pytest_cache/
